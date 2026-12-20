@@ -18,7 +18,7 @@ en la carpeta Programas.
 
 | Programa | Descripción | Estructuras utilizadas |
 |----------|-------------|------------------------|
-| Pendiente | Pendiente | Pendiente |
+| [Menu](Programas/Menu/Descripcion.md) | Aplicación con menú principal y formularios secundarios MDI. | Clases, constructores, eventos Click, foreach, métodos, creación de objetos, MdiParent, MdiChildren, Show(), Close() y propiedades de controles. |
 
 ## 3. Ejemplos individuales
 
